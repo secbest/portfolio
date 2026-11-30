@@ -1,32 +1,24 @@
-import Nav from './components/Nav.jsx'
-import Hero from './components/Hero.jsx'
-import About from './components/About.jsx'
-import Skills from './components/Skills.jsx'
-import Education from './components/Education.jsx'
-import Projects from './components/Projects.jsx'
-import Contact from './components/Contact.jsx'
-import { useTheme } from './useTheme.js'
+import { Route, Routes } from 'react-router-dom'
+import Layout from './Layout.jsx'
+import Home from './pages/Home.jsx'
+import About from './pages/About.jsx'
+import Projects from './pages/Projects.jsx'
+import ProjectDetail from './pages/ProjectDetail.jsx'
+import Contact from './pages/Contact.jsx'
+import NotFound from './pages/NotFound.jsx'
 
+// Every page shares the Layout (NavLink nav + footer); the matched child renders in its <Outlet />.
 export default function App() {
-  const [theme, toggleTheme] = useTheme()
-
   return (
-    <>
-      <a className="skip" href="#main-content">
-        Skip to main content
-      </a>
-      <Nav theme={theme} onToggleTheme={toggleTheme} />
-      <main id="main-content" tabIndex={-1}>
-        <Hero />
-        <About />
-        <Skills />
-        <Education />
-        <Projects />
-        <Contact />
-      </main>
-      <footer className="site-footer">
-        <p>© 2026 Jasper Teo Kheng Cher · K0126002 Web Programming · Gachon University · Built with React and Vite</p>
-      </footer>
-    </>
+    <Routes>
+      <Route path="/" element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="about" element={<About />} />
+        <Route path="projects" element={<Projects />} />
+        <Route path="projects/:id" element={<ProjectDetail />} />
+        <Route path="contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }

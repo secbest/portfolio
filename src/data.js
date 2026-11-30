@@ -103,6 +103,9 @@ export const projects = [
     year: 'Sep – Nov 2024',
     category: 'Internship',
     summary: 'My first internship project: a resident-facing council website, built in WordPress.',
+    description:
+      'A resident-facing website for Jalan Besar Town Council, built in WordPress during my first internship at SF Technologies.',
+    highlights: ['Built with WordPress, the Elementor page builder and the OceanWP theme', "Designed for the residents who use the council's services every day", 'Live today at jbtc.org.sg'],
     tags: ['WordPress', 'Elementor', 'OceanWP', 'Web Design'],
     href: 'https://jbtc.org.sg/',
     linkLabel: 'Visit site',
@@ -113,6 +116,9 @@ export const projects = [
     year: 'Nov 2024 – Feb 2025',
     category: 'Internship',
     summary: 'My second internship project: a company website for a Singapore web development firm, built in WordPress.',
+    description:
+      'A company website for SF Technologies, a Singapore web development firm, built in WordPress as my second internship project.',
+    highlights: ['Built with WordPress and the Elementor page builder', 'Web design and development for the company I interned at', 'Live today at sftechnologies.co'],
     tags: ['WordPress', 'Elementor', 'Web Design'],
     href: 'https://sftechnologies.co/',
     linkLabel: 'Visit site',
@@ -123,6 +129,9 @@ export const projects = [
     year: 'Oct 2025 – Feb 2026',
     category: 'Industry',
     summary: 'An industry project with SCCCI: an AI portal that scores resumes against job descriptions.',
+    description:
+      'An industry project with SCCCI: an AI-powered portal that scores a resume against a job description.',
+    highlights: ['Python and Flask back end with a SQLite database', 'Uses the Gemini API to compare resumes with job descriptions', 'Delivered as an industry project over Oct 2025 – Feb 2026'],
     tags: ['Python', 'Flask', 'SQLite', 'Gemini API'],
   },
   {
@@ -131,6 +140,9 @@ export const projects = [
     year: 'Apr – Aug 2026',
     category: 'Industry',
     summary: "An industry project with SCCCI: a finance automation platform that replaces an ambulance company's paper memos.",
+    description:
+      "An industry project with SCCCI: a finance automation platform that replaces an ambulance company's paper memos.",
+    highlights: ['React front end with a Node.js back end and a PostgreSQL database', 'Connects to the Xero API for finance data', 'Live at efar-platform.vercel.app'],
     tags: ['React', 'Node.js', 'PostgreSQL', 'Xero API'],
     href: 'https://efar-platform.vercel.app/login',
     linkLabel: 'Visit site',
@@ -141,6 +153,9 @@ export const projects = [
     year: 'Oct 2026',
     category: 'Course',
     summary: 'Search millions of books with the Open Library API. Built with JavaScript and fetch(), deployed on GitHub Pages.',
+    description:
+      'A book search app built for the Web Programming course. It queries the Open Library API with fetch() and is deployed on GitHub Pages.',
+    highlights: ['Plain JavaScript with the fetch() API, no framework', 'Searches millions of books through Open Library', 'Deployed on GitHub Pages'],
     tags: ['JavaScript', 'fetch()', 'GitHub Pages'],
     href: 'https://secbest.github.io/webpro-book-search/',
     linkLabel: 'Live site',
@@ -151,8 +166,14 @@ export const projects = [
     year: 'Oct 2026',
     category: 'Course',
     summary: "Team 16's proposal for a better club website. Keyboard friendly, with a skip link, and a Lighthouse accessibility score of 100.",
+    description:
+      "Team 16's proposal for a better Gachon WIND Baseball Club website, built for the Web Programming course.",
+    highlights: ['Keyboard friendly, with a skip link', 'Lighthouse accessibility score of 100', 'Hand-written HTML and CSS, no framework'],
     tags: ['HTML', 'CSS', 'Accessibility'],
     href: 'https://secbest.github.io/WebProgrammingGachon/project/',
     linkLabel: 'Live site',
   },
 ]
+
+// Home page stat callouts. `codingSince` is the year I started my IT studies at ITE; change it to update "years coding".
+export const codingSince = 2023

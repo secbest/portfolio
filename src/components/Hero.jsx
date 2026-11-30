@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { profile } from '../data.js'
 
 const base = import.meta.env.BASE_URL
@@ -50,12 +51,12 @@ export default function Hero() {
         </p>
         <p className="lead">{profile.tagline}</p>
         <p className="actions">
-          <a className="button" href="#projects">
+          <Link className="button" to="/projects">
             View projects
-          </a>
-          <a className="button ghost" href="#contact">
+          </Link>
+          <Link className="button ghost" to="/contact">
             Get in touch
-          </a>
+          </Link>
         </p>
       </div>
     </section>

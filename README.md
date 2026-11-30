@@ -6,7 +6,10 @@ Live site: https://secbest.github.io/portfolio/
 
 ## React concepts used
 
-- Components and props: `Section`, `Nav`, `Hero`, `About`, `Skills`, `Education`, `Projects` (with `FilterBar` and `ProjectCard`), `Contact`
+- React Router v6 (Week 13 Friday): `BrowserRouter` in `main.jsx`, routes in `App.jsx` (`/`, `/about`, `/projects`, `/projects/:id`, `/contact`, `*` for 404), a shared `Layout` with `NavLink` navigation, `Footer` and `<Outlet />`, `useParams` and `useNavigate(-1)` in `ProjectDetail`, `useSearchParams` for the project filters
+- Components and props: `Layout`, `Hero`, `Skills`, `Education`, `ProjectCard`, `ContactForm`, `Section`; pages in `src/pages` (`Home`, `About`, `Projects`, `ProjectDetail`, `Contact`, `NotFound`)
+- Project data lives in `src/data.js`, not in JSX
+- Controlled form: the Contact page form is React state, validated, and logs to the console on submit
 - `children`: `Section` wraps whatever each section shows
 - Lists and keys: skills, projects, education and certifications are rendered with `.map()` from `src/data.js`
 - State (`useState`): project filter, skill tabs, education dialog, copy-email feedback
@@ -27,6 +30,10 @@ Live site: https://secbest.github.io/portfolio/
 npm install
 npm run dev
 ```
+
+## Routing on GitHub Pages
+
+Pages has no server-side routing, so opening `/portfolio/projects/efar` directly would 404. The `postbuild` script copies `dist/index.html` to `dist/404.html` (Pages serves that file for unknown paths), so React Router can read the URL and render the right page.
 
 ## Deploy
 
