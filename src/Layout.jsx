@@ -6,6 +6,7 @@ const links = [
   { to: '/', label: 'Home', end: true },
   { to: '/about', label: 'About' },
   { to: '/projects', label: 'Projects' },
+  { to: '/work', label: 'Work' },
   { to: '/contact', label: 'Contact' },
 ]
 

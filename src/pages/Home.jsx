@@ -33,14 +33,15 @@ export default function Home() {
           ))}
         </dl>
       </section>
-      <Section id="featured" number="01" label="featured" title="Latest projects">
+      <Section id="featured" number="01" label="featured" title="Latest featured work">
         <ul className="cards">
           {projects.slice(-3).map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </ul>
-        <p>
-          <Link to="/projects">See all {projects.length} projects →</Link>
+        <p className="actions">
+          <Link to="/work">See all {projects.length} featured projects →</Link>
+          <Link to="/projects">Browse my GitHub repositories →</Link>
         </p>
       </Section>
     </>

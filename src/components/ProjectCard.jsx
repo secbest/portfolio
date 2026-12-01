@@ -8,7 +8,7 @@ export default function ProjectCard({ project }) {
         {project.category} · {project.year}
       </p>
       <h3>
-        <Link className="card-link" to={`/projects/${project.id}`}>
+        <Link className="card-link" to={`/work/${project.id}`}>
           {project.title}
         </Link>
       </h3>
@@ -21,7 +21,7 @@ export default function ProjectCard({ project }) {
         ))}
       </ul>
       <p className="links">
-        <Link to={`/projects/${project.id}`}>
+        <Link to={`/work/${project.id}`}>
           View details<span className="sr-only"> for {project.title}</span> →
         </Link>
       </p>

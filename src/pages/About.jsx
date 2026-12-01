@@ -1,6 +1,7 @@
 import Section from '../components/Section.jsx'
 import Skills from '../components/Skills.jsx'
 import Education from '../components/Education.jsx'
+import GitHubProfile from '../components/GitHubProfile.jsx'
 import { usePageTitle } from '../usePageTitle.js'
 import { certifications, experience, profile } from '../data.js'
 
@@ -57,6 +58,7 @@ export default function About() {
           </aside>
         </div>
       </Section>
+      <GitHubProfile />
       <Skills />
       <Education />
     </>
